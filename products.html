@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Products | Novatech</title>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+   <link rel="stylesheet" href="styles/product.css">
+   <link rel="stylesheet" href="styles/cart.css">
+</head>
+<body>
+ 
+   <!-- NAVIGATION + PAGE HEADER -->
+   <header class="hero-nav page-hero">
+      <div class="navbar">
+         <a href="index.html" class="logo">NOVATECH<span>.</span></a>
+
+         <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#category">CATEGORY</a></li>
+            <li><a href="products.html" class="active">PRODUCTS</a></li>
+            <li><a href="index.html#featured-product">FEATURED PRODUCT</a></li>
+            <li><a href="index.html#why-us">WHY US</a></li>
+         </ul>
+
+         <a href="#contact" class="nav-btn">CONTACT US &rarr;</a>
+      </div>
+
+      <div class="page-header">
+         <p>OUR GADGETS</p>
+         <h1>Explore Our Products</h1>
+         <span>Browse every gadget at NOVATECH, from smartphones and laptops to everyday accessories.</span>
+      </div>
+   </header>
+
+   <main class="shop">
+
+      <!-- SEARCH AND FILTER -->
+      <div class="filter-bar">
+         <label>
+            Search
+            <input type="search" id="search" placeholder="Search products...">
+         </label>
+
+         <label>
+            Category
+            <select id="category-filter">
+               <option value="all">All Categories</option>
+               <option value="smartphones">Smartphones</option>
+               <option value="laptops">Laptops</option>
+               <option value="audio">Audio</option>
+               <option value="wearables">Wearables</option>
+               <option value="accessories">Accessories</option>
+               <option value="gaming">Gaming</option>
+               <option value="devices">Devices</option>
+            </select>
+         </label>
+
+         <label>
+            Price
+            <select id="price-filter">
+               <option value="all">All Prices</option>
+               <option value="0-50000">Under ₦50,000</option>
+               <option value="50000-100000">₦50,000 - ₦100,000</option>
+               <option value="100000-300000">₦100,000 - ₦300,000</option>
+               <option value="300000-700000">₦300,000 - ₦700,000</option>
+               <option value="700000-1000000">₦700,000 - ₦1,000,000</option>
+               <option value="1000000">Above ₦1,000,000</option>
+            </select>
+         </label>
+      </div>
+
+      <!-- PRODUCT CATEGORIES -->
+      <div class="category-chips">
+         <button class="chip active" data-category="all">All</button>
+         <button class="chip" data-category="smartphones">Smartphones</button>
+         <button class="chip" data-category="laptops">Laptops</button>
+         <button class="chip" data-category="audio">Audio</button>
+         <button class="chip" data-category="wearables">Wearables</button>
+         <button class="chip" data-category="accessories">Accessories</button>
+         <button class="chip" data-category="gaming">Gaming</button>
+         <button class="chip" data-category="devices">Devices</button>
+      </div>
+
+      <!-- ALL PRODUCTS -->
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+
+      <div class="products-container" id="products">
+         <!-- JavaScript generates products here -->
+      </div>
+
+      <!-- NO RESULTS MESSAGE -->
+      <p class="no-results" id="no-results" hidden>
+         No products match your search. Try another word or filter.
+      </p>
+
+      <!-- PAGINATION -->
+      <nav class="pagination" id="pagination"
+         aria-label="Product pages">
+      </nav>
+
+   </main>
+
+   <!-- FOOTER -->
+   <footer class="footer" id="contact">
+
+      <div class="footer-container">
+         <div class="footer-brand">
+            <a href="index.html" class="footer-logo">NOVATECH<span>.</span></a>
+            <p>
+               Your destination for premium gadgets and modern technology.
+               Discover quality products designed to make everyday life smarter.
+            </p>
+            <div class="social-links">
+               <a href="#" aria-label="Facebook">f</a>
+               <a href="#" aria-label="Instagram">ig</a>
+               <a href="#" aria-label="X">X</a>
+               <a href="#" aria-label="LinkedIn">in</a>
+            </div>
+         </div>
+
+         <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="index.html#category">Categories</a></li>
+               <li><a href="index.html#featured-product">Featured Products</a></li>
+               <li><a href="index.html#why-us">Why Choose Us</a></li>
+               <li><a href="index.html#newsletter">Newsletter</a></li>
+            </ul>
+         </div>
+
+         <div class="footer-column">
+            <h3>Categories</h3>
+            <ul>
+               <li><a href="products.html?category=smartphones">Smartphones</a></li>
+               <li><a href="products.html?category=laptops">Laptops</a></li>
+               <li><a href="products.html?category=audio">Headphones</a></li>
+               <li><a href="products.html?category=wearables">Smartwatches</a></li>
+               <li><a href="products.html">All Products</a></li>
+            </ul>
+         </div>
+
+         <div class="footer-column">
+            <h3>Customer Support</h3>
+            <ul>
+               <li><a href="#">Help Centre</a></li>
+               <li><a href="#">Shipping Information</a></li>
+               <li><a href="#">Returns &amp; Refunds</a></li>
+               <li><a href="#">Privacy Policy</a></li>
+               <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+         </div>
+      </div>
+
+      <div class="footer-contact">
+         <div class="contact-item">
+            <span class="material-symbols-outlined">mail</span>
+            <div><h4>Email Us</h4><p>support@novatech.com</p></div>
+         </div>
+         <div class="contact-item">
+            <span class="material-symbols-outlined">call</span>
+            <div><h4>Call Us</h4><p>+234 800 000 0000</p></div>
+         </div>
+         <div class="contact-item">
+            <span class="material-symbols-outlined">location_on</span>
+            <div><h4>Our Location</h4><p>Your City, Nigeria</p></div>
+         </div>
+      </div>
+
+      <div class="footer-bottom">
+         <p>&copy; 2026 NOVATECH. All rights reserved.</p>
+         <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+         </div>
+         <p>Designed with care by NOVATECH.</p>
+      </div>
+
+   </footer>
+
+   <script src="js/data.js"></script>
+   <script src="js/cart.js"></script>
+   <script src="js/products.js"></script>
+</body>
+</html>

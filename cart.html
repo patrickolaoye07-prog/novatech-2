@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Your Cart | Novatech</title>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+   <link rel="stylesheet" href="styles/product.css">
+   <link rel="stylesheet" href="styles/cart.css">
+   <link rel="stylesheet" href="styles/details.css">
+</head>
+<body>
+
+   <header class="hero-nav page-hero">
+      <div class="navbar">
+         <a href="index.html" class="logo">NOVATECH<span>.</span></a>
+         <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#category">CATEGORY</a></li>
+            <li><a href="products.html" class="active">PRODUCTS</a></li>
+            <li><a href="index.html#featured-product">FEATURED PRODUCT</a></li>
+            <li><a href="index.html#why-us">WHY US</a></li>
+         </ul>
+         <a href="#contact" class="nav-btn">CONTACT US &rarr;</a>
+      </div>
+      <div class="page-header compact">
+         <p>YOUR ORDER</p>
+         <h1>Shopping Cart</h1>
+      </div>
+   </header>
+
+   <main class="details-page">
+
+      <div id="cart-layout" class="cart-layout" hidden>
+         <div class="cart-items" id="cart-items"></div>
+
+         <aside class="cart-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row"><span>Items</span><strong id="summary-count">0</strong></div>
+            <div class="summary-row"><span>Subtotal</span><strong id="summary-subtotal">₦0</strong></div>
+            <div class="summary-row muted"><span>Delivery</span><span>Agreed at checkout</span></div>
+            <div class="summary-row total"><span>Total</span><strong id="summary-total">₦0</strong></div>
+
+            <a href="#" class="whatsapp-btn" id="checkout-btn" target="_blank" rel="noopener">
+               <span class="material-symbols-outlined">chat</span> CHECKOUT VIA WHATSAPP
+            </a>
+            <button type="button" class="text-btn" id="clear-cart">Clear cart</button>
+            <a href="products.html" class="text-link">&larr; Continue shopping</a>
+         </aside>
+      </div>
+
+      <section id="cart-empty" class="not-found" hidden>
+         <h2>Your cart is empty</h2>
+         <p>Looks like you haven't added anything yet.</p>
+         <a href="products.html" class="primary-btn">START SHOPPING</a>
+      </section>
+
+   </main>
+
+   <footer class="footer" id="contact">
+      <div class="footer-container">
+         <div class="footer-brand">
+            <a href="index.html" class="footer-logo">NOVATECH<span>.</span></a>
+            <p>Your destination for premium gadgets and modern technology. Discover quality products designed to make everyday life smarter.</p>
+            <div class="social-links">
+               <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+               <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+               <a href="https://x.com" target="_blank" rel="noopener" aria-label="X">X</a>
+               <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            </div>
+         </div>
+         <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="index.html#category">Categories</a></li>
+               <li><a href="index.html#featured-product">Featured Products</a></li>
+               <li><a href="index.html#why-us">Why Choose Us</a></li>
+               <li><a href="cart.html">Cart</a></li>
+            </ul>
+         </div>
+         <div class="footer-column">
+            <h3>Categories</h3>
+            <ul>
+               <li><a href="products.html?category=smartphones">Smartphones</a></li>
+               <li><a href="products.html?category=laptops">Laptops</a></li>
+               <li><a href="products.html?category=audio">Headphones</a></li>
+               <li><a href="products.html?category=wearables">Smartwatches</a></li>
+               <li><a href="products.html">All Products</a></li>
+            </ul>
+         </div>
+         <div class="footer-column">
+            <h3>Customer Support</h3>
+            <ul>
+               <li><a href="#">Help Centre</a></li>
+               <li><a href="#">Shipping Information</a></li>
+               <li><a href="#">Returns &amp; Refunds</a></li>
+               <li><a href="#">Privacy Policy</a></li>
+               <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+         </div>
+      </div>
+      <div class="footer-contact">
+         <div class="contact-item"><span class="material-symbols-outlined">mail</span><div><h4>Email Us</h4><p>patrickolaoye07@gmail.com</p></div></div>
+         <div class="contact-item"><span class="material-symbols-outlined">call</span><div><h4>Call Us</h4><p>+234 816 381 1657</p></div></div>
+         <div class="contact-item"><span class="material-symbols-outlined">location_on</span><div><h4>Owode-ede, Osun State</h4><p>Osogbo, Nigeria</p></div></div>
+      </div>
+      <div class="footer-bottom">
+         <p>&copy; 2026 NOVATECH. All rights reserved.</p>
+         <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+         <p>Designed with care by NOVATECH.</p>
+      </div>
+   </footer>
+
+   <script src="js/data.js"></script>
+   <script src="js/cart.js"></script>
+   <script src="js/cart-page.js"></script>
+</body>
+</html>

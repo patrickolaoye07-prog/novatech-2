@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Novatech</title>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+   <link rel="stylesheet" href="styles/style.css">
+   <link rel="stylesheet" href="styles/cart.css">
+</head>
+<body> 
+   <div class="hero-nav" id="home">
+      <div class="navbar">
+        <a href="#" class="logo">NOVATECH<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home" class="home active">HOME</a></li>
+            <li><a href="#category" class="category">CATEGORY</a></li>
+            <li><a href="products.html">PRODUCTS</a></li>
+            <li><a href="#featured-product" class="featured-product">FEATURED PRODUCT</a></li>
+            <li><a href="#why-us" class="why-us">WHY US</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-btn">CONTACT US &rarr;</a>
+      </div>
+
+      <div class="hero">
+         <p>PREMIUM GADGETS</p>
+         <p>SMARTPHONES</p>
+
+         <a href="products.html" class="shop-now-btn">SHOP NOW</a>
+
+         <img src="images/smartphone (1).png" alt="Picture of a phone
+         " class="hero-picture">
+      </div>
+   </div>
+
+   
+   <section class="product-categories" id="category">
+
+      <div class="section-heading">
+         <p>EXPLORE OUR COLLECTION</p>
+         <h2>Shop By Category</h2>
+         <span>
+               Discover quality gadgets designed to keep you connected.
+         </span>
+      </div>
+
+      <div class="category-container">
+
+         <div class="category-card">
+               <div class="category-image">
+                  <img src="images/smartphone (2).png" alt="Smartphones">
+               </div>
+               <div class="category-info">
+                  <h3>Smartphones</h3>
+                  <a href="products.html?category=smartphones">Explore Collection &rarr;</a>
+               </div>
+         </div>
+
+         <div class="category-card">
+               <div class="category-image">
+                  <img src="images/laptop (1).png" alt="Laptops">
+               </div>
+               <div class="category-info">
+                  <h3>Laptops</h3>
+                  <a href="products.html?category=laptops">Explore Collection &rarr;</a>
+               </div>
+         </div>
+
+         <div class="category-card">
+               <div class="category-image">
+                  <img src="images/headphone (1).png" alt="Headphones">
+               </div>
+               <div class="category-info">
+                  <h3>Headphones</h3>
+                  <a href="products.html?category=audio">Explore Collection &rarr;</a>
+               </div>
+         </div>
+
+         <div class="category-card">
+               <div class="category-image">
+                  <img src="images/smartwatch (1).png" alt="Smartwatches">
+               </div>
+               <div class="category-info">
+                  <h3>Smartwatches</h3>
+                  <a href="products.html?category=wearables">Explore Collection &rarr;</a>
+               </div>
+         </div>
+
+      </div>
+
+   </section>
+
+
+   
+   <section class="featured-product-section" id="featured-product">
+
+      <div class="section-heading">
+         <p>OUR TOP PICKS</p>
+         <h2>Featured Products</h2>
+         <span>Explore some of our most popular gadgets and accessories.</span>
+      </div>
+
+      <div class="products-container">
+
+         <!-- Product 1 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">BEST SELLER</span>
+                  <img src="images/smartphone (3).png" alt="Stylus Flagship Smartphone">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">SMARTPHONES</p>
+                  <h3>Stylus Flagship Smartphone</h3>
+                  <p class="rating">★★★★★ <span>(4.8)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦1,450,000</strong>
+                     <del>₦1,550,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="50">ADD TO CART +</button>
+               </div>
+         </div>
+
+         <!-- Product 2 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">POPULAR</span>
+                  <img src="images/headphone (3).png" alt="RGB Gaming Headset">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">AUDIO</p>
+                  <h3>RGB Gaming Headset</h3>
+                  <p class="rating">★★★★★ <span>(4.7)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦55,000</strong>
+                     <del>₦65,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="7">ADD TO CART +</button>
+               </div>
+         </div>
+
+         <!-- Product 3 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">NEW</span>
+                  <img src="images/smartwatch (1).png" alt="Smartwatch">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">WEARABLES</p>
+                  <h3>Smart Fitness Watch</h3>
+                  <p class="rating">★★★★★ <span>(4.9)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦85,000</strong>
+                     <del>₦100,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="53">ADD TO CART +</button>
+               </div>
+         </div>
+
+         <!-- Product 4 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">HOT DEAL</span>
+                  <img src="images/laptop (3).png" alt="Gaming Laptop">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">LAPTOPS</p>
+                  <h3>Gaming Laptop</h3>
+                  <p class="rating">★★★★★ <span>(4.6)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦1,450,000</strong>
+                     <del>₦1,550,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="45">ADD TO CART +</button>
+               </div>
+         </div>
+
+      </div>
+
+      <div class="view-all">
+         <a href="products.html">VIEW ALL PRODUCTS &rarr;</a>
+      </div>
+
+</section>
+
+
+   <section class="promotion">
+
+      <div class="promotion-content">
+
+         <p class="promotion-label">LIMITED TIME OFFER</p>
+
+         <h2>Upgrade Your Tech.<br>
+               Upgrade Your Life.</h2>
+
+         <p class="promotion-description">
+               Discover amazing deals on selected premium gadgets.
+               Get the technology you love at prices you'll appreciate.
+         </p>
+
+         <a href="#featured-product" class="promotion-btn">
+               EXPLORE DEALS &rarr;
+         </a>
+
+         <span class="promotion-note">
+               Quality gadgets. Exceptional value.
+         </span>
+
+      </div>
+
+      <div class="promotion-image">
+         <img src="images/consoles (4).png" alt="Featured promotional gadget">
+      </div>
+
+   </section>
+
+
+   
+
+<section class="why-choose-novatech" id="why-us">
+
+    <div class="why-heading">
+        <p>WHY NOVATECH</p>
+        <h2>Technology Shopping, <span>Made Better.</span></h2>
+        <p class="why-intro">
+            Everything you need for a smarter, easier and more
+            reliable shopping experience.
+        </p>
+    </div>
+
+    <div class="benefits-container">
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">verified</span>
+            </div>
+            <h3>Quality You Can Trust</h3>
+            <p>Carefully selected gadgets that deliver dependable performance.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">security</span>
+            </div>
+            <h3>Secure Shopping</h3>
+            <p>A convenient shopping experience with secure payment options.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">local_shipping</span>
+            </div>
+            <h3>Convenient Delivery</h3>
+            <p>Get your favourite gadgets delivered right to your doorstep.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">support_agent</span>
+            </div>
+            <h3>Here to Help</h3>
+            <p>Get assistance whenever you need help with your shopping.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+   <section class="newsletter" id="newsletter">
+      <div class="newsletter-content">
+         <p class="newsletter-label">STAY IN THE LOOP</p>
+
+         <h2>Get the Latest Tech <span>Updates.</span></h2>
+
+         <p class="newsletter-description">
+               Subscribe to our newsletter for new arrivals, exclusive deals,
+               and the latest updates from NOVATECH.
+         </p>
+
+         <form class="newsletter-form">
+               <input 
+                  type="email" 
+                  placeholder="Enter your email address"
+                  required
+               >
+
+               <button type="submit">SUBSCRIBE &rarr;</button>
+         </form>
+
+         <p class="newsletter-note">
+               No spam. Just great tech updates.
+         </p>
+      </div>
+   </section>
+
+   
+   <footer class="footer" id="contact">
+
+      <div class="footer-container">
+
+         <!-- BRAND INFORMATION -->
+         <div class="footer-brand">
+               <a href="#" class="footer-logo">NOVATECH<span>.</span></a>
+
+               <p>
+                  Your destination for premium gadgets and modern technology.
+                  Discover quality products designed to make everyday life smarter.
+               </p>
+
+               <div class="social-links">
+                  <a href="https://facebook.com" target="_blank" aria-label="Facebook">f</a>
+                  <a href="https://instagram.com" target="_blank" aria-label="Instagram">ig</a>
+                  <a href="https://x.com" target="_blank" aria-label="X">X</a>
+                  <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">in</a>
+               </div>
+         </div>
+
+         <!-- QUICK LINKS -->
+         <div class="footer-column">
+               <h3>Quick Links</h3>
+
+               <ul>
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#category">Categories</a></li>
+                  <li><a href="#featured-product">Featured Products</a></li>
+                  <li><a href="#why-us">Why Choose Us</a></li>
+                  <li><a href="#newsletter">Newsletter</a></li>
+               </ul>
+         </div>
+
+         <!-- CATEGORIES -->
+         <div class="footer-column">
+               <h3>Categories</h3>
+
+               <ul>
+                  <li><a href="products.html?category=smartphones">Smartphones</a></li>
+                  <li><a href="products.html?category=laptops">Laptops</a></li>
+                  <li><a href="products.html?category=audio">Headphones</a></li>
+                  <li><a href="products.html?category=wearables">Smartwatches</a></li>
+                  <li><a href="products.html">All Products</a></li>
+               </ul>
+         </div>
+
+         <!-- CUSTOMER SUPPORT -->
+         <div class="footer-column">
+               <h3>Customer Support</h3>
+
+               <ul>
+                  <li><a href="#">Help Centre</a></li>
+                  <li><a href="#">Shipping Information</a></li>
+                  <li><a href="#">Returns & Refunds</a></li>
+                  <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms & Conditions</a></li>
+               </ul>
+         </div>
+
+      </div>
+
+      <!-- CONTACT STRIP -->
+      <div class="footer-contact">
+
+         <div class="contact-item">
+               <span class="material-symbols-outlined">mail</span>
+               <div>
+                  <h4>Email Us</h4>
+                  <p>patrickolaoye07@gmail.com</p>
+               </div>
+         </div>
+
+         <div class="contact-item">
+               <span class="material-symbols-outlined">call</span>
+               <div>
+                  <h4>Call Us</h4>
+                  <p>+234 816 381 1657</p>
+               </div>
+         </div>
+
+         <div class="contact-item">
+               <span class="material-symbols-outlined">location_on</span>
+               <div>
+                  <h4>Owode-ede, Osun State</h4>
+                  <p>Osogbo, Nigeria</p>
+               </div>
+         </div>
+
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+
+         <p>&copy; 2026 NOVATECH. All rights reserved.</p>
+
+         <div class="footer-bottom-links">
+               <a href="#">Privacy Policy</a>
+               <a href="#">Terms of Service</a>
+         </div>
+
+         <p>Designed with care by NOVATECH.</p>
+
+      </div>
+
+   </footer>
+
+
+   <script src="js/data.js"></script>
+   <script src="js/cart.js"></script>
+</body>
+</html
+               </div>
+         </div>
+
+         <!-- Product 2 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">POPULAR</span>
+                  <img src="images/headphone (3).png" alt="RGB Gaming Headset">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">AUDIO</p>
+                  <h3>RGB Gaming Headset</h3>
+                  <p class="rating">★★★★★ <span>(4.7)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦55,000</strong>
+                     <del>₦65,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="7">ADD TO CART +</button>
+               </div>
+         </div>
+
+         <!-- Product 3 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">NEW</span>
+                  <img src="images/smartwatch (1).png" alt="Smartwatch">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">WEARABLES</p>
+                  <h3>Smart Fitness Watch</h3>
+                  <p class="rating">★★★★★ <span>(4.9)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦85,000</strong>
+                     <del>₦100,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="53">ADD TO CART +</button>
+               </div>
+         </div>
+
+         <!-- Product 4 -->
+         <div class="product-card">
+               <div class="product-image">
+                  <span class="product-badge">HOT DEAL</span>
+                  <img src="images/laptop (3).png" alt="Laptop">
+               </div>
+
+               <div class="product-details">
+                  <p class="product-category">COMPUTERS</p>
+                  <h3>Ultra Slim Laptop</h3>
+                  <p class="rating">★★★★★ <span>(4.6)</span></p>
+
+                  <div class="product-price">
+                     <strong>₦1,250,000</strong>
+                     <del>₦1,350,000</del>
+                  </div>
+
+                  <button class="cart-btn" data-add-to-cart="43">ADD TO CART +</button>
+               </div>
+         </div>
+
+      </div>
+
+      <div class="view-all">
+         <a href="products.html">VIEW ALL PRODUCTS &rarr;</a>
+      </div>
+
+</section>
+
+
+   <section class="promotion">
+
+      <div class="promotion-content">
+
+         <p class="promotion-label">LIMITED TIME OFFER</p>
+
+         <h2>Upgrade Your Tech.<br>
+               Upgrade Your Life.</h2>
+
+         <p class="promotion-description">
+               Discover amazing deals on selected premium gadgets.
+               Get the technology you love at prices you'll appreciate.
+         </p>
+
+         <a href="#featured-product" class="promotion-btn">
+               EXPLORE DEALS &rarr;
+         </a>
+
+         <span class="promotion-note">
+               Quality gadgets. Exceptional value.
+         </span>
+
+      </div>
+
+      <div class="promotion-image">
+         <img src="images/consoles (4).png" alt="Featured promotional gadget">
+      </div>
+
+   </section>
+
+
+   
+
+<section class="why-choose-novatech" id="why-us">
+
+    <div class="why-heading">
+        <p>WHY NOVATECH</p>
+        <h2>Technology Shopping, <span>Made Better.</span></h2>
+        <p class="why-intro">
+            Everything you need for a smarter, easier and more
+            reliable shopping experience.
+        </p>
+    </div>
+
+    <div class="benefits-container">
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">verified</span>
+            </div>
+            <h3>Quality You Can Trust</h3>
+            <p>Carefully selected gadgets that deliver dependable performance.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">security</span>
+            </div>
+            <h3>Secure Shopping</h3>
+            <p>A convenient shopping experience with secure payment options.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">local_shipping</span>
+            </div>
+            <h3>Convenient Delivery</h3>
+            <p>Get your favourite gadgets delivered right to your doorstep.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">
+                <span class="material-symbols-outlined">support_agent</span>
+            </div>
+            <h3>Here to Help</h3>
+            <p>Get assistance whenever you need help with your shopping.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+   <section class="newsletter" id="newsletter">
+      <div class="newsletter-content">
+         <p class="newsletter-label">STAY IN THE LOOP</p>
+
+         <h2>Get the Latest Tech <span>Updates.</span></h2>
+
+         <p class="newsletter-description">
+               Subscribe to our newsletter for new arrivals, exclusive deals,
+               and the latest updates from NOVATECH.
+         </p>
+
+         <form class="newsletter-form">
+               <input 
+                  type="email" 
+                  placeholder="Enter your email address"
+                  required
+               >
+
+               <button type="submit">SUBSCRIBE &rarr;</button>
+         </form>
+
+         <p class="newsletter-note">
+               No spam. Just great tech updates.
+         </p>
+      </div>
+   </section>
+
+   
+   <footer class="footer" id="contact">
+
+      <div class="footer-container">
+
+         <!-- BRAND INFORMATION -->
+         <div class="footer-brand">
+               <a href="#" class="footer-logo">NOVATECH<span>.</span></a>
+
+               <p>
+                  Your destination for premium gadgets and modern technology.
+                  Discover quality products designed to make everyday life smarter.
+               </p>
+
+               <div class="social-links">
+                  <a href="https://facebook.com" target="_blank" aria-label="Facebook">f</a>
+                  <a href="https://instagram.com" target="_blank" aria-label="Instagram">ig</a>
+                  <a href="https://x.com" target="_blank" aria-label="X">X</a>
+                  <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">in</a>
+               </div>
+         </div>
+
+         <!-- QUICK LINKS -->
+         <div class="footer-column">
+               <h3>Quick Links</h3>
+
+               <ul>
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#category">Categories</a></li>
+                  <li><a href="#featured-product">Featured Products</a></li>
+                  <li><a href="#why-us">Why Choose Us</a></li>
+                  <li><a href="#newsletter">Newsletter</a></li>
+               </ul>
+         </div>
+
+         <!-- CATEGORIES -->
+         <div class="footer-column">
+               <h3>Categories</h3>
+
+               <ul>
+                  <li><a href="products.html?category=smartphones">Smartphones</a></li>
+                  <li><a href="products.html?category=laptops">Laptops</a></li>
+                  <li><a href="products.html?category=audio">Headphones</a></li>
+                  <li><a href="products.html?category=wearables">Smartwatches</a></li>
+                  <li><a href="products.html">All Products</a></li>
+               </ul>
+         </div>
+
+         <!-- CUSTOMER SUPPORT -->
+         <div class="footer-column">
+               <h3>Customer Support</h3>
+
+               <ul>
+                  <li><a href="#">Help Centre</a></li>
+                  <li><a href="#">Shipping Information</a></li>
+                  <li><a href="#">Returns & Refunds</a></li>
+                  <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms & Conditions</a></li>
+               </ul>
+         </div>
+
+      </div>
+
+      <!-- CONTACT STRIP -->
+      <div class="footer-contact">
+
+         <div class="contact-item">
+               <span class="material-symbols-outlined">mail</span>
+               <div>
+                  <h4>Email Us</h4>
+                  <p>patrickolaoye07@gmail.com</p>
+               </div>
+         </div>
+
+         <div class="contact-item">
+               <span class="material-symbols-outlined">call</span>
+               <div>
+                  <h4>Call Us</h4>
+                  <p>+234 816 381 1657</p>
+               </div>
+         </div>
+
+         <div class="contact-item">
+               <span class="material-symbols-outlined">location_on</span>
+               <div>
+                  <h4>Owode-ede, Osun State</h4>
+                  <p>Osogbo, Nigeria</p>
+               </div>
+         </div>
+
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+
+         <p>&copy; 2026 NOVATECH. All rights reserved.</p>
+
+         <div class="footer-bottom-links">
+               <a href="#">Privacy Policy</a>
+               <a href="#">Terms of Service</a>
+         </div>
+
+         <p>Designed with care by NOVATECH.</p>
+
+      </div>
+
+   </footer>
+
+
+   <script src="js/data.js"></script>
+   <script src="js/cart.js"></script>
+</body>
+</html>

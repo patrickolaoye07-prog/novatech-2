@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Product Details | Novatech</title>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+   <link rel="stylesheet" href="styles/product.css">
+   <link rel="stylesheet" href="styles/cart.css">
+   <link rel="stylesheet" href="styles/details.css">
+</head>
+<body>
+
+   <header class="hero-nav page-hero">
+      <div class="navbar">
+         <a href="index.html" class="logo">NOVATECH<span>.</span></a>
+         <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#category">CATEGORY</a></li>
+            <li><a href="products.html" class="active">PRODUCTS</a></li>
+            <li><a href="index.html#featured-product">FEATURED PRODUCT</a></li>
+            <li><a href="index.html#why-us">WHY US</a></li>
+         </ul>
+         <a href="#contact" class="nav-btn">CONTACT US &rarr;</a>
+      </div>
+      <div class="page-header compact">
+         <p>PRODUCT DETAILS</p>
+         <h1 id="header-title">Loading...</h1>
+      </div>
+   </header>
+
+   <main class="details-page">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+         <a href="index.html">Home</a> <span>/</span>
+         <a href="products.html">Products</a> <span>/</span>
+         <a href="products.html" id="crumb-category">Category</a> <span>/</span>
+         <strong id="crumb-name">Product</strong>
+      </nav>
+
+      <!-- Filled in by js/details.js -->
+      <section id="product-detail" class="product-detail" hidden>
+         <div class="detail-image">
+            <img id="detail-img" src="" alt="">
+         </div>
+
+         <div class="detail-info">
+            <p class="detail-category" id="detail-category"></p>
+            <h2 id="detail-name"></h2>
+            <p class="rating" id="detail-rating"></p>
+            <strong class="detail-price" id="detail-price"></strong>
+            <p class="stock"><span class="material-symbols-outlined">check_circle</span> In stock</p>
+            <p class="detail-description" id="detail-description"></p>
+
+            <ul class="detail-features" id="detail-features"></ul>
+
+            <div class="buy-row">
+               <div class="qty" aria-label="Quantity">
+                  <button type="button" id="qty-minus" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty" value="1" min="1" max="99" aria-label="Quantity">
+                  <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+               </div>
+               <button type="button" class="primary-btn" id="add-to-cart">ADD TO CART +</button>
+            </div>
+
+            <a href="#" class="whatsapp-btn" id="whatsapp-btn" target="_blank" rel="noopener">
+               <span class="material-symbols-outlined">chat</span> ORDER VIA WHATSAPP
+            </a>
+
+            <ul class="perks">
+               <li><span class="material-symbols-outlined">local_shipping</span> Convenient delivery to your doorstep</li>
+               <li><span class="material-symbols-outlined">verified</span> Quality-checked gadgets</li>
+               <li><span class="material-symbols-outlined">support_agent</span> Support whenever you need help</li>
+            </ul>
+         </div>
+      </section>
+
+      <!-- Shown when the id in the URL doesn't match a product -->
+      <section id="not-found" class="not-found" hidden>
+         <h2>Product not found</h2>
+         <p>We couldn't find that product. It may have been removed.</p>
+         <a href="products.html" class="primary-btn">BROWSE ALL PRODUCTS</a>
+      </section>
+
+      <section id="related" class="related" hidden>
+         <h2>You may also like</h2>
+         <div class="products-container" id="related-products"></div>
+      </section>
+
+   </main>
+
+   <footer class="footer" id="contact">
+      <div class="footer-container">
+         <div class="footer-brand">
+            <a href="index.html" class="footer-logo">NOVATECH<span>.</span></a>
+            <p>Your destination for premium gadgets and modern technology. Discover quality products designed to make everyday life smarter.</p>
+            <div class="social-links">
+               <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+               <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+               <a href="https://x.com" target="_blank" rel="noopener" aria-label="X">X</a>
+               <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            </div>
+         </div>
+         <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="index.html#category">Categories</a></li>
+               <li><a href="index.html#featured-product">Featured Products</a></li>
+               <li><a href="index.html#why-us">Why Choose Us</a></li>
+               <li><a href="cart.html">Cart</a></li>
+            </ul>
+         </div>
+         <div class="footer-column">
+            <h3>Categories</h3>
+            <ul>
+               <li><a href="products.html?category=smartphones">Smartphones</a></li>
+               <li><a href="products.html?category=laptops">Laptops</a></li>
+               <li><a href="products.html?category=audio">Headphones</a></li>
+               <li><a href="products.html?category=wearables">Smartwatches</a></li>
+               <li><a href="products.html">All Products</a></li>
+            </ul>
+         </div>
+         <div class="footer-column">
+            <h3>Customer Support</h3>
+            <ul>
+               <li><a href="#">Help Centre</a></li>
+               <li><a href="#">Shipping Information</a></li>
+               <li><a href="#">Returns &amp; Refunds</a></li>
+               <li><a href="#">Privacy Policy</a></li>
+               <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+         </div>
+      </div>
+      <div class="footer-contact">
+         <div class="contact-item"><span class="material-symbols-outlined">mail</span><div><h4>Email Us</h4><p>patrickolaoye07@gmail.com</p></div></div>
+         <div class="contact-item"><span class="material-symbols-outlined">call</span><div><h4>Call Us</h4><p>+234 816 381 1657</p></div></div>
+         <div class="contact-item"><span class="material-symbols-outlined">location_on</span><div><h4>Owode-ede, Osun State</h4><p>Osogbo, Nigeria</p></div></div>
+      </div>
+      <div class="footer-bottom">
+         <p>&copy; 2026 NOVATECH. All rights reserved.</p>
+         <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+         <p>Designed with care by NOVATECH.</p>
+      </div>
+   </footer>
+
+   <script src="js/data.js"></script>
+   <script src="js/cart.js"></script>
+   <script src="js/details.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* Shared cart UI: navbar link + toast. Load after product.css / style.css */
+.cart-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    color: #b9c3d5;
+    margin: 0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.cart-link:hover { color: #60a5fa; }
+.cart-link .material-symbols-outlined { font-size: 26px; }
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cart-count[hidden] { display: none; }
+
+#toast {
+    position: fixed;
+    left: 50%;
+    bottom: 30px;
+    transform: translate(-50%, 30px);
+    background: #0b1428;
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s ease;
+    z-index: 100;
+}
+#toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (max-width: 650px) {
+    .cart-link { order: 2; margin: 0; }
+}
+
+/* Extra button on product listing cards */
+.product-card .add-btn {
+    margin-top: 8px;
+    background: #2563eb;
+    color: #fff;
+}
+.product-card .add-btn:hover { background: #1d4ed8; }
